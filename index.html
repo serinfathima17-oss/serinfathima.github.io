@@ -271,18 +271,20 @@ section{position:relative;padding:110px 48px;border-bottom:1px solid var(--line)
 }
 .sheet-preview.has-image{
   background-image:none;
+  background:#eae6da;
   padding:0;
 }
 .sheet-preview.has-image img{
   position:absolute;inset:0;
   width:100%;height:100%;
-  object-fit:cover;
+  object-fit:contain;
   object-position:center;
-  filter:saturate(0.92) contrast(1.03);
+  padding:10px;
+  background:#eae6da;
 }
 .sheet-preview.has-image::after{
   content:"";position:absolute;inset:0;
-  background:linear-gradient(to top, rgba(13,28,25,0.85) 0%, rgba(13,28,25,0.05) 45%);
+  background:linear-gradient(to top, rgba(13,28,25,0.78) 0%, rgba(13,28,25,0) 22%);
 }
 .sheet-preview.has-image .sheet-tag{
   position:relative;z-index:2;
@@ -376,6 +378,7 @@ footer{
     <a href="#fieldwork">Fieldwork</a>
     <a href="#projects">Projects</a>
     <a href="#education">Education</a>
+    <a href="#beyond">Beyond</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
@@ -383,8 +386,8 @@ footer{
 <!-- ================= HERO ================= -->
 <header class="hero">
   <div class="contour-bg"></div>
-  <div class="grid-corner tl">10.5276° N, 76.2144° E<br>THRISSUR — KERALA — IN</div>
-  <div class="grid-corner br">SHEET 01 / 06<br>REV. 2026</div>
+  <div class="grid-corner tl">10.5276° N, 76.2144° E<br>THRISSUR — KERALA — INDIA</div>
+  <div class="grid-corner br">SHEET 01 / 07<br>REV. 2026</div>
 
   <div class="hero-coord">ENVIRONMENTAL SCIENCE — GEOSPATIAL ANALYSIS</div>
   <h1>Serin<br>Fath<em>i</em>ma</h1>
@@ -536,6 +539,20 @@ footer{
         </div>
       </div>
 
+      <div class="sheet reveal">
+        <div class="sheet-preview"><span class="sheet-tag">MAP PREVIEW — ADD SCREENSHOT</span></div>
+        <div class="sheet-body">
+          <div class="sheet-meta"><h3>Field Survey Associate</h3><span class="sheet-date">2025</span></div>
+          <div class="sheet-org">Vikatan Magazine — Tamil Nadu Assembly Election Public Opinion Survey</div>
+          <ul>
+            <li>Assisted in field and telephonic data collection for a large-scale public opinion survey conducted ahead of the Tamil Nadu Legislative Assembly elections.</li>
+            <li>Collected and recorded respondent data following structured survey protocols across assigned areas.</li>
+            <li>Gained practical experience in structured data collection, survey execution, and field coordination.</li>
+          </ul>
+          <div class="sheet-tools"><span>Survey Design</span><span>Field Data Collection</span></div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -632,11 +649,31 @@ footer{
   </div>
 </section>
 
+<!-- ================= BEYOND THE FIELD ================= -->
+<section id="beyond">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Beyond the Field</h2>
+      <div class="section-index">06 — VOLUNTEERING</div>
+    </div>
+    <div class="two-col">
+      <div class="record reveal" style="border-top:1px solid var(--line);">
+        <div class="record-top"><h4>NSS — National Service Scheme Volunteer</h4><span class="record-date">HIGHER SEC. &amp; B.SC.</span></div>
+        <div class="record-sub">University of Calicut · Community service, awareness campaigns &amp; social development initiatives</div>
+      </div>
+      <div class="record reveal" style="border-top:1px solid var(--line);">
+        <div class="record-top"><h4>Guide Volunteer — Bharat Scouts &amp; Guides</h4><span class="record-date">CLASS 5 – 10</span></div>
+        <div class="record-sub">Early foundation in teamwork, discipline &amp; community service</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= CONTACT ================= -->
 <footer id="contact">
   <div class="container">
     <div class="contact-head reveal">
-      <div class="eyebrow">06 — GET IN TOUCH</div>
+      <div class="eyebrow">07 — GET IN TOUCH</div>
       <h2>Let's map<br>something out.</h2>
     </div>
     <div class="contact-links reveal">
@@ -645,8 +682,8 @@ footer{
       <a href="https://www.linkedin.com/in/serin-fathima-23065b31a" target="_blank" rel="noopener">LinkedIn <span class="mono">/in/serin-fathima-23065b31a</span></a>
     </div>
     <div class="foot-bottom">
-      <span>SERIN FATHIMA — THRISSUR, KERALA, IN</span>
-      <span>DATUM: WGS84 · SHEET 06 / 06</span>
+      <span>SERIN FATHIMA — THRISSUR, KERALA, INDIA</span>
+      <span>DATUM: WGS84 · SHEET 07 / 07</span>
     </div>
   </div>
 </footer>
